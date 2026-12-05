@@ -9,3 +9,11 @@
 // он имеет права
 // не пьян
 // Если может – вернуть ‘может’, если нет – ‘не может’.
+
+const hasLicence = true;
+const age = 20;
+const isDrunk = false;
+
+const canDrive = hasLicence && age >= 18 && !isDrunk ? "Может" : "Не Может";
+
+console.log(canDrive);
